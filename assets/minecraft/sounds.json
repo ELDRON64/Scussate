@@ -1,0 +1,89 @@
+{
+  "entity.player.death": {
+    "sounds": [
+      "custom/player_death"
+    ],
+	"replace": true,
+	"subtitle": "OH NOOOOOOOO"
+  },
+  
+  "item.spear.lunge_3": {
+    "sounds": [
+      "custom/principe"
+    ],
+	"replace": true,
+	"subtitle": "turu tuturu tu tu"
+  },
+  
+  "entity.villager.yes": {
+    "sounds": [
+        {
+            "name": "custom/buongiorno1"
+        },
+        {
+            "name": "custom/buongiorno2"
+        },
+        {
+            "name": "custom/buongiorno3"
+        },
+        {
+            "name": "custom/buongiorno4"
+        },
+        {
+            "name": "custom/buongiorno5"
+        }
+    ],
+    "replace": true,
+    "subtitle": ""
+  },
+  
+  "entity.villager.no": {
+    "sounds": [
+        {
+            "name": "custom/arrivederci1"
+        },
+        {
+            "name": "custom/arrivederci2"
+        }
+    ],
+    "replace": true,
+    "subtitle": ""
+  },
+  
+  "entity.villager.ambient": {
+    "sounds": [
+        {
+            "name": "custom/ehh1"
+        },
+        {
+            "name": "custom/ehh2"
+        },
+        {
+            "name": "custom/va"
+        }
+    ],
+    "replace": true,
+    "subtitle": ""
+  },
+  
+  "entity.villager.trade": {
+    "sounds": [
+        {
+            "name": "custom/ok1"
+        },
+        {
+            "name": "custom/ok2"
+        }
+    ],
+    "replace": true,
+    "subtitle": ""
+  },
+  
+  "entity.villager.death": {
+    "sounds": [
+        "custom/vabeneallora"
+    ],
+    "replace": true,
+    "subtitle": ""
+  }
+}
